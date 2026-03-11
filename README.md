@@ -1,16 +1,51 @@
-# React + Vite
+# Restaurant Order Panel
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple restaurant order management application built with React, Bootstrap, and Firebase.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[View the project](https://restaurant-order-panel-fbee7.web.app/)
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project was developed as a single-screen restaurant panel where a user can manage menu items, create an order, complete payment, and view completed orders.
 
-## Expanding the ESLint configuration
+The application is designed to be clean, practical, and easy to use.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- View menu items
+- Add products to an active order
+- Increase or decrease product quantity
+- See the total amount instantly
+- Complete payment
+- Add new menu items
+- Update product prices
+- Delete menu items
+- Save completed orders to Firebase
+- View completed orders in a popup window
+- Keep the active cart after page refresh with localStorage
+
+## Technologies
+
+- React.js
+- Bootstrap
+- Firebase Firestore
+- Firebase Hosting
+- Vite
+
+## Project Structure
+
+```bash
+src/
+  components/
+    MenuList.jsx
+    MenuManager.jsx
+    OrderPanel.jsx
+    OrdersModal.jsx
+  firebase/
+    config.js
+  styles/
+    app.css
+  App.jsx
+  main.jsx
