@@ -1,0 +1,109 @@
+.manager-item-card {
+  padding: 16px;
+  border-radius: 16px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.manager-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.manager-item-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.manager-item-current-price {
+  color: #6b7280;
+  font-size: 0.95rem;
+}.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.orders-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1050;
+}
+
+.orders-modal-card {
+  width: 100%;
+  max-width: 760px;
+  max-height: 85vh;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+}
+
+.orders-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px 24px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.orders-modal-body {
+  padding: 24px;
+  max-height: calc(85vh - 90px);
+  overflow-y: auto;
+}
+
+.history-order-card {
+  padding: 18px;
+  border-radius: 18px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.history-order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.history-order-number {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.history-order-date {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.history-order-total {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.history-order-items {
+  display: grid;
+  gap: 10px;
+}
+
+.history-order-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #374151;
+  font-size: 0.95rem;
+}
